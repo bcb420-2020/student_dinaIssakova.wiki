@@ -1,4 +1,6 @@
-Welcome to Dina's BCB420 Course Journal!
+Name: Dina Issakova
+Github Handle: dinaIssakova
+Link to course Repo: https://github.com/bcb420-2020/student_dinaIssakova
 
 __TOC__
 
