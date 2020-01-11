@@ -1,0 +1,32 @@
+Welcome to Dina's BCB420 Course Journal!
+
+__TOC__
+
+==1.1 Initial Setup==
+===Objectives===
+To set up my github repo, course journal, and docker for use in this course. <br>
+Estimated duration: 45 minutes, accounting for technical issues. <br>
+Actual duration: 1 hour. <br>
+
+===Github===
+* Submitted issue with repository name. Issue: couldn't edit repo. Fixed by including both github handles in repo. 
+* Edited home page to BCB420 Journal 
+* Added links to wiki in readme and to wiki + repo on class directory. 
+
+===Docker===
+* Installed Docker. Couldn't download Desktop version (Required Windows 10 Pro) so I used Docker Toolbox. 
+* Didn't work in cmd/bash: worked in docker quick start terminal. There's probably a way to just start it from the cmd that I'm missing but I'll use this for now. 
+* Copied Dockerfile into my working repository, and used it to build the Docker image. 
+* Issue: didn't initially work as when I'd copied the bcb420 Dockerfile it added a .txt extention. Fixed by formatting my build as : docker build -t docker-whale -f ./Dockerfile.txt .
+* Created a new container of the image. 
+
+===Conclusions===
+* Docker is tricky to use; I'd likely prefer to use it only on big projects when I think it might be useful or necessary. 
+
+===Future directions/outlook===
+* Go through the preparatory material, in particular the plaigiarism unit, insights and other required setup. 
+
+
+
+
+
