@@ -4,4 +4,4 @@ __TOC__
 
 ==1.1 Initial Setup==
 
-https://github.com/bcb420-2020/student_dinaIssakova/wiki/
+https://github.com/bcb420-2020/student_dinaIssakova/wiki/1.1-Initial-Setup
